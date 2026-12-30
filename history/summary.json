@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 1351,
+      "2026-12-30": 1410,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -400,7 +400,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 1351,
+      "2026-12-30": 1410,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -772,17 +772,17 @@
     "url": "https://lynx.re",
     "icon": "https://icons.duckduckgo.com/ip3/lynx.re.ico",
     "slug": "lynx-re",
-    "status": "down",
+    "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "81.91%",
+    "uptimeDay": "81.37%",
     "uptimeWeek": "89.03%",
-    "uptimeMonth": "92.50%",
-    "uptimeYear": "99.10%",
+    "uptimeMonth": "92.37%",
+    "uptimeYear": "99.09%",
     "time": 889,
-    "timeDay": 805,
-    "timeWeek": 795,
-    "timeMonth": 755,
-    "timeYear": 880,
+    "timeDay": 807,
+    "timeWeek": 796,
+    "timeMonth": 756,
+    "timeYear": 879,
     "dailyMinutesDown": {
       "2026-01-07": 41,
       "2026-01-13": 21,
@@ -818,7 +818,7 @@
       "2026-12-25": 302,
       "2026-12-28": 116,
       "2026-12-29": 241,
-      "2026-12-30": 180
+      "2026-12-30": 239
     }
   },
   {
@@ -836,7 +836,7 @@
     "timeDay": 602,
     "timeWeek": 3523,
     "timeMonth": 5487,
-    "timeYear": 22572,
+    "timeYear": 22561,
     "dailyMinutesDown": {
       "2026-01-06": 17,
       "2026-01-10": 15,
@@ -923,7 +923,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 1352,
+      "2026-12-30": 1410,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
